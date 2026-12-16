@@ -105,12 +105,12 @@ export const trustedOrganizations: TrustedOrganizationCategory[] = [
     category: "Santé et Pharmacie",
     organizations: [
       {
-        name: "Ever Green Pharmaceuticals Africa",
+        name: "EverGreen Distribution",
         logo: {
-          src: "/images/partners/ever-green-pharma.jpg",
-          alt: "Ever Green Pharmaceuticals Africa",
-          width: 400,
-          height: 144,
+          src: "/images/partners/evergreen-distribution.jpg",
+          alt: "EverGreen Distribution",
+          width: 1003,
+          height: 296,
         },
         plate: "light",
       },
