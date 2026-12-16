@@ -73,7 +73,7 @@ export const solutions: Solution[] = [
   {
     number: "08",
     name: "Bakery",
-    tagline: "Baking quality. Building value.",
+    tagline: "Baking quality, joyful bites.",
     description:
       "Pain, pâtisseries, pizzas et autres produits de boulangerie et de pâtisserie.",
   },
