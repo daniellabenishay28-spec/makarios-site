@@ -70,4 +70,11 @@ export const solutions: Solution[] = [
     tagline: "Connecting needs to resources.",
     description: "Commerce général et solutions d’approvisionnement.",
   },
+  {
+    number: "08",
+    name: "Bakery",
+    tagline: "Baking quality. Building value.",
+    description:
+      "Pain, pâtisseries, pizzas et autres produits de boulangerie et de pâtisserie.",
+  },
 ];
