@@ -4,7 +4,7 @@ import { Reveal } from "@/components/motion/Reveal";
 
 export const metadata: Metadata = {
   title: "Solutions",
-  description: "Les 7 solutions business de MAKARIOS CORPORATION.",
+  description: "Les 8 solutions business de MAKARIOS CORPORATION.",
 };
 
 export default function SolutionsPage() {
